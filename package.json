@@ -1,0 +1,8 @@
+{
+  "name": "kammul-paara",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kammul Paara — Sri Lankan Avurudu slap championship with online 1v1. Game By LioNKoLLA.",
+  "scripts": { "dev": "node dev-server.js" },
+  "engines": { "node": ">=18" }
+}
